@@ -3,7 +3,7 @@ manifest:
     remote: zmkfirmware
   remotes:
     - name: zmkfirmware
-      url-base: https://github.com
+      url-base: https://github.com/zmkfirmware
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -11,3 +11,4 @@ manifest:
       import: app/west.yml
   self:
     path: config
+
