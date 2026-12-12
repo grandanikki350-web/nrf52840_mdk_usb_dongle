@@ -11,7 +11,7 @@ include:
 
   - board: nice_nano_v2
     shield: corne_right
-    cmake-args: "-DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=y -DEXTRA_CONF_FILE=/__w/nrf52840_mdk_usb_dongle/nrf52840_mdk_usb_dongle/boards/shields/corne/corne_right_central.conf"
+    cmake-args: "-DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=y -DCONFIG_ZMK_BLE=y -DCONFIG_ZMK_KEYBOARD_NAME=\"Corne Right\""
     artifact-name: corne_right_central
 
   - board: nice_nano_v2
