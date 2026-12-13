@@ -128,5 +128,23 @@
                                      &kp LEFT  &kp RIGHT  &to 0        &to 0      &kp LEFT_ARROW  &kp RIGHT
             >;
         };
+
+        layer_10 {
+            bindings = <
+&trans  &kp LC(LS(LG(DOWN)))  &kp LC(LS(LG(UP_ARROW)))  &kp LC(LS(LG(LEFT_ARROW)))  &kp LC(LS(LG(RIGHT)))  &trans    &trans  &kp RC(RS(RG(LEFT)))  &kp RC(RS(RG(RIGHT_ARROW)))  &kp RC(RS(RG(UP_ARROW)))  &kp RC(RS(RG(DOWN_ARROW)))  &trans
+&trans  &kp LC(LG(DOWN))      &kp LC(LG(UP_ARROW))      &kp LC(LG(LEFT))            &kp LC(LG(RIGHT))      &trans    &trans  &kp RC(RG(LEFT))      &kp RC(RG(RIGHT))            &kp RC(RG(UP_ARROW))      &kp RC(RG(DOWN))            &trans
+&trans  &fullscreen           &kp LC(R)                 &kp LC(T)                   &kp LC(F)              &trans    &trans  &kp RC(F)             &kp RC(T)                    &kp RC(R)                 &fullscreen                 &trans
+                                                        &to 0                       &to 2                  &trans    &trans  &to 2                 &to 0
+            >;
+        };
+
+        layer_11 {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+                        &trans  &trans  &trans    &trans  &trans  &trans
+            >;
+        };
     };
 };
