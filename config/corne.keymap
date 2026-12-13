@@ -40,14 +40,14 @@
         compatible = "zmk,combos";
 
         rshift12 {
-            bindings = <&sk RSHFT>;
+            bindings = <&kt RSHFT>;
             key-positions = <8 9>;
             layers = <12>;
             slow-release;
         };
 
         lshift12 {
-            bindings = <&sk LSHFT>;
+            bindings = <&kt LSHFT>;
             key-positions = <3 2>;
             layers = <12>;
             slow-release;
@@ -77,6 +77,75 @@
         rshift {
             bindings = <&kt RSHFT>;
             key-positions = <8 9>;
+            layers = <0>;
+            slow-release;
+        };
+
+        commaleftdefault {
+            bindings = <&kp COMMA>;
+            key-positions = <16 4>;
+            layers = <0>;
+            slow-release;
+        };
+
+        commarightdefult {
+            bindings = <&kp COMMA>;
+            key-positions = <19 7>;
+            layers = <0>;
+            slow-release;
+        };
+
+        questionmarkdefault {
+            bindings = <&kp QUESTION>;
+            key-positions = <15 3>;
+            layers = <0>;
+            slow-release;
+        };
+
+        questionmarkdefautr {
+            bindings = <&kp QUESTION>;
+            key-positions = <20 8>;
+            layers = <0>;
+            slow-release;
+        };
+
+        sqtlefttdefault {
+            bindings = <&kp SQT>;
+            key-positions = <14 2>;
+            layers = <0>;
+            slow-release;
+        };
+
+        sqtrightdefault {
+            bindings = <&kp SQT>;
+            key-positions = <21 9>;
+            layers = <0>;
+            slow-release;
+        };
+
+        exclamtionpoint {
+            bindings = <&kp EXCLAMATION>;
+            key-positions = <15 16>;
+            layers = <0>;
+            slow-release;
+        };
+
+        exclamtionright {
+            bindings = <&kp EXCLAMATION>;
+            key-positions = <19 20>;
+            layers = <0>;
+            slow-release;
+        };
+
+        period {
+            bindings = <&kp PERIOD>;
+            key-positions = <15 14>;
+            layers = <0>;
+        };
+
+        periodrightdefault {
+            bindings = <&kp PERIOD>;
+            key-positions = <20 21>;
             layers = <0>;
             slow-release;
         };
