@@ -152,7 +152,7 @@
 &kp BSPC           &kp GRAVE  &kp PIPE   &kp LEFT_BRACE  &kp RIGHT_BRACE  &kp UNDERSCORE    &kp UNDERSCORE  &kp LEFT_BRACE  &kp RIGHT_BRACE  &kp PIPE   &kp GRAVE  &kp BSPC
 &kp APOS           &kp SEMI   &kp BSLH   &kp LBKT        &kp RBKT         &kp EQUAL         &kp EQUAL       &kp LBKT        &kp RBKT         &kp BSLH   &kp SEMI   &kp APOS
 &kp DOUBLE_QUOTES  &kp COLON  &kp COMMA  &kp PERIOD      &kp QUESTION     &kp PLUS          &kp PLUS        &kp QUESTION    &kp PERIOD       &kp COMMA  &kp COLON  &kp DOUBLE_QUOTES
-                                         &to 0           &kp AT_SIGN      &to 0             &to 0           &kp AT_SIGN     &to 0
+                                         &to 0           &kp AT_SIGN      &to 9             &to 9           &kp AT_SIGN     &to 0
             >;
         };
     };
