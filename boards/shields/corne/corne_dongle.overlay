@@ -28,5 +28,6 @@
 };
 
 &foostan_corne_6col_layout {
+    kscan = <&mock_kscan>;
     transform = <&default_transform>;
 };
