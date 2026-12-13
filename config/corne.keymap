@@ -110,5 +110,14 @@
                                                  &to 0              &kp LC(LS(LG(N)))              &kp LC(LS(LG(G)))    &kp RC(RS(RG(G)))  &kp RC(RS(RG(N)))              &to 0
             >;
         };
+
+        layer_8 {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+                        &trans  &trans  &trans    &trans  &trans  &trans
+            >;
+        };
     };
 };
