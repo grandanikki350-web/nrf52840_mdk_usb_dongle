@@ -44,7 +44,7 @@
 &kp TAB    &kp Q  &kp W  &kp E  &kp R  &kp T        &kp Y    &kp U  &kp I      &kp O    &kp P     &kp BSPC
 &kp LCTRL  &kp A  &kp S  &kp D  &kp F  &kp G        &kp H    &kp J  &kp K      &kp L    &kp SEMI  &kp SQT
 &kp LSHFT  &kp Z  &kp X  &kp C  &kp V  &kp B        &kp N    &kp M  &kp COMMA  &kp DOT  &kp FSLH  &kp ESC
-                         &mo 3  &mo 1  &kp SPACE    &kp RET  &mo 2  &mo 3
+                         &mo 3  &mo 1  &kp SPACE    &kp RET  &to 2  &to 0
             >;
         };
 
@@ -120,7 +120,7 @@
             >;
         };
 
-        layer_9 {
+        numbers {
             bindings = <
 &kp BSPC       &kp N5     &kp N6     &kp N7    &kp N8     &kp N9       &kp N9     &kp N8          &kp N7     &kp N6     &kp N5     &kp BSPC
 &kp LC(LG(M))  &kp N4     &kp N3     &kp N2    &kp N1     &kp N0       &kp N0     &kp N1          &kp N2     &kp N3     &kp N4     &kp RC(RG(M))
@@ -131,10 +131,10 @@
 
         layer_10 {
             bindings = <
-&none           &kp LC(LS(LG(DOWN)))  &kp LC(LS(LG(UP_ARROW)))  &kp LC(LS(LG(LEFT_ARROW)))  &kp LC(LS(LG(RIGHT)))  &kp LC(LG(NUMBER_6))    &none           &kp RC(RS(RG(LEFT)))  &kp RC(RS(RG(RIGHT_ARROW)))  &kp RC(RS(RG(UP_ARROW)))  &kp RC(RS(RG(DOWN_ARROW)))  &none
-&none           &kp LC(LG(DOWN))      &kp LC(LG(UP_ARROW))      &kp LC(LG(LEFT))            &kp LC(LG(RIGHT))      &kp LC(LG(NUMBER_3))    &none           &kp RC(RG(LEFT))      &kp RC(RG(RIGHT))            &kp RC(RG(UP_ARROW))      &kp RC(RG(DOWN))            &none
-&kp LC(LG(N5))  &fullscreen           &kp LC(R)                 &kp LC(T)                   &kp LC(F)              &kp LC(LG(N7))          &none           &kp RC(F)             &kp RC(T)                    &kp RC(R)                 &fullscreen                 &none
-                                                                &to 0                       &to 2                  &kp LC(LG(N8))          &kp RC(RG(N8))  &to 2                 &to 0
+&none           &kp LC(LS(LG(DOWN)))  &kp LC(LS(LG(UP_ARROW)))  &kp LC(LS(LG(LEFT_ARROW)))  &kp LC(LS(LG(RIGHT)))  &kp LC(LG(NUMBER_6))    &kp RC(RG(NUMBER_6))  &kp RC(RS(RG(LEFT)))  &kp RC(RS(RG(RIGHT_ARROW)))  &kp RC(RS(RG(UP_ARROW)))  &kp RC(RS(RG(DOWN_ARROW)))  &none
+&none           &kp LC(LG(DOWN))      &kp LC(LG(UP_ARROW))      &kp LC(LG(LEFT))            &kp LC(LG(RIGHT))      &kp LC(LG(NUMBER_3))    &kp RC(RG(NUMBER_3))  &kp RC(RG(LEFT))      &kp RC(RG(RIGHT))            &kp RC(RG(UP_ARROW))      &kp RC(RG(DOWN))            &none
+&kp LC(LG(N5))  &fullscreen           &kp LC(R)                 &kp LC(T)                   &kp LC(F)              &kp LC(LG(N7))          &kp RC(RG(N7))        &kp RC(F)             &kp RC(T)                    &kp RC(R)                 &fullscreen                 &kp RC(RG(N5))
+                                                                &to 0                       &to 2                  &kp LC(LG(N8))          &kp RC(RG(N8))        &to 2                 &to 0
             >;
         };
 
@@ -149,10 +149,10 @@
 
         layer_12 {
             bindings = <
-&trans  &trans          &trans          &trans                &trans                &trans            &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &kp LC(LG(N5))  &kp LC(LG(N7))  &kp LC(LG(NUMBER_3))  &kp LC(LG(NUMBER_6))  &trans            &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans          &trans          &trans                &trans                &trans            &trans  &trans  &trans  &trans  &trans  &trans
-                                        &trans                &trans                &kp LC(LG(N8))    &trans  &trans  &trans
+&kp BSPC           &kp GRAVE  &kp PIPE   &kp LEFT_BRACE  &kp RIGHT_BRACE  &kp UNDERSCORE    &kp UNDERSCORE  &kp LEFT_BRACE  &kp RIGHT_BRACE  &kp PIPE   &kp GRAVE  &kp BSPC
+&kp APOS           &kp SEMI   &kp BSLH   &kp LBKT        &kp RBKT         &kp EQUAL         &kp EQUAL       &kp LBKT        &kp RBKT         &kp BSLH   &kp SEMI   &kp APOS
+&kp DOUBLE_QUOTES  &kp COLON  &kp COMMA  &kp PERIOD      &kp QUESTION     &kp PLUS          &kp PLUS        &kp QUESTION    &kp PERIOD       &kp COMMA  &kp COLON  &kp DOUBLE_QUOTES
+                                         &to 0           &kp AT_SIGN      &to 0             &to 0           &kp AT_SIGN     &to 0
             >;
         };
     };
