@@ -40,14 +40,14 @@
         compatible = "zmk,combos";
 
         rshift12 {
-            bindings = <&kt RSHFT>;
+            bindings = <&sk RSHFT>;
             key-positions = <8 9>;
             layers = <12>;
             slow-release;
         };
 
         lshift12 {
-            bindings = <&kt LSHFT>;
+            bindings = <&sk LSHFT>;
             key-positions = <3 2>;
             layers = <12>;
             slow-release;
