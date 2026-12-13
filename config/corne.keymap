@@ -101,5 +101,14 @@
                                                                 &kp LS(LG(D))      &kp LC(LS(LG(Y)))         &kp LA(LG(L))        &kp RA(RG(L))      &kp RC(RS(RG(Y)))         &kp RS(RG(D))
             >;
         };
+
+        layer_7 {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+                        &trans  &trans  &trans    &trans  &trans  &trans
+            >;
+        };
     };
 };
