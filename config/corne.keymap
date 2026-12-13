@@ -131,10 +131,10 @@
 
         layer_10 {
             bindings = <
-&none  &kp LC(LS(LG(DOWN)))  &kp LC(LS(LG(UP_ARROW)))  &kp LC(LS(LG(LEFT_ARROW)))  &kp LC(LS(LG(RIGHT)))  &none    &none  &kp RC(RS(RG(LEFT)))  &kp RC(RS(RG(RIGHT_ARROW)))  &kp RC(RS(RG(UP_ARROW)))  &kp RC(RS(RG(DOWN_ARROW)))  &none
-&none  &kp LC(LG(DOWN))      &kp LC(LG(UP_ARROW))      &kp LC(LG(LEFT))            &kp LC(LG(RIGHT))      &none    &none  &kp RC(RG(LEFT))      &kp RC(RG(RIGHT))            &kp RC(RG(UP_ARROW))      &kp RC(RG(DOWN))            &none
-&none  &fullscreen           &kp LC(R)                 &kp LC(T)                   &kp LC(F)              &none    &none  &kp RC(F)             &kp RC(T)                    &kp RC(R)                 &fullscreen                 &none
-                                                       &to 0                       &to 2                  &none    &none  &to 2                 &to 0
+&none           &kp LC(LS(LG(DOWN)))  &kp LC(LS(LG(UP_ARROW)))  &kp LC(LS(LG(LEFT_ARROW)))  &kp LC(LS(LG(RIGHT)))  &kp LC(LG(NUMBER_6))    &none           &kp RC(RS(RG(LEFT)))  &kp RC(RS(RG(RIGHT_ARROW)))  &kp RC(RS(RG(UP_ARROW)))  &kp RC(RS(RG(DOWN_ARROW)))  &none
+&none           &kp LC(LG(DOWN))      &kp LC(LG(UP_ARROW))      &kp LC(LG(LEFT))            &kp LC(LG(RIGHT))      &kp LC(LG(NUMBER_3))    &none           &kp RC(RG(LEFT))      &kp RC(RG(RIGHT))            &kp RC(RG(UP_ARROW))      &kp RC(RG(DOWN))            &none
+&kp LC(LG(N5))  &fullscreen           &kp LC(R)                 &kp LC(T)                   &kp LC(F)              &kp LC(LG(N7))          &none           &kp RC(F)             &kp RC(T)                    &kp RC(R)                 &fullscreen                 &none
+                                                                &to 0                       &to 2                  &kp LC(LG(N8))          &kp RC(RG(N8))  &to 2                 &to 0
             >;
         };
 
@@ -149,10 +149,10 @@
 
         layer_12 {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-                        &trans  &trans  &trans    &trans  &trans  &trans
+&trans  &trans          &trans          &trans                &trans                &trans            &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &kp LC(LG(N5))  &kp LC(LG(N7))  &kp LC(LG(NUMBER_3))  &kp LC(LG(NUMBER_6))  &trans            &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans          &trans          &trans                &trans                &trans            &trans  &trans  &trans  &trans  &trans  &trans
+                                        &trans                &trans                &kp LC(LG(N8))    &trans  &trans  &trans
             >;
         };
     };
