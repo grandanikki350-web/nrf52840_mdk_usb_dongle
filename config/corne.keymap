@@ -95,10 +95,10 @@
 
         layer_6 {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-                        &trans  &trans  &trans    &trans  &trans  &trans
+&kp LS(LG(NUMBER_6))   &kp LC(LS(LG(X)))     &kp LC(LS(LG(O)))  &kp LC(LG(J))      &kp LC(LG(LEFT_BRACKET))  &kp LC(LG(EQUAL))    &kp RC(RS(EQUAL))  &kp RC(RG(LEFT_BRACKET))  &kp RC(RG(J))      &kp RC(RS(RG(O)))  &kp RC(RS(RG(X)))     &kp RS(RG(NUMBER_6))
+&kp LA(LG(PERIOD))     &kp LC(LS(LG(W)))     &kp LC(LS(LG(E)))  &kp LC(LS(LG(R)))  &to 0                     &fullscreen          &fullscreen        &to 0                     &kp RC(RS(RG(R)))  &kp RC(RS(RG(E)))  &kp RC(RS(RG(W)))     &kp RA(RG(PERIOD))
+&kp LS(LG(SEMICOLON))  &kp LC(LA(NUMBER_1))  &kp LC(LG(T))      &kp LC(LS(I))      &msc (MOVE_Y(-20))        &msc MOVE_Y(20)      &msc MOVE_Y(20)    &msc (MOVE_Y(-20))        &kp RC(RS(I))      &kp RC(RG(T))      &kp RC(RA(NUMBER_1))  &kp RS(RG(SEMICOLON))
+                                                                &kp LS(LG(D))      &kp LC(LS(LG(Y)))         &kp LA(LG(L))        &kp RA(RG(L))      &kp RC(RS(RG(Y)))         &kp RS(RG(D))
             >;
         };
     };
