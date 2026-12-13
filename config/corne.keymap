@@ -174,10 +174,10 @@
 
         mouse {
             bindings = <
-&control_center       &kp ESC                &kp LC(S)       &kp TAB          &kp LG(SPACE)       &to 0                &to 0              &kp RG(SPACE)       &kp TAB         &kp RC(S)        &kp ESC               &control_center
-&fullscreen           &mmv MOVE_LEFT         &mmv MOVE_UP    &mmv MOVE_DOWN   &mmv MOVE_RIGHT     &kp LC(LS(LG(A)))    &kp LC(LS(LG(A)))  &mmv MOVE_LEFT      &mmv MOVE_DOWN  &mmv MOVE_UP     &mmv MOVE_RIGHT       &fullscreen
-&kp LG(LEFT_BRACKET)  &kp LG(RIGHT_BRACKET)  &msc SCRL_LEFT  &msc SCRL_RIGHT  &msc (MOVE_Y(-20))  &msc MOVE_Y(20)      &msc MOVE_Y(20)    &msc (MOVE_Y(-20))  &msc SCRL_LEFT  &msc SCRL_RIGHT  &kp RG(LEFT_BRACKET)  &kp RG(RIGHT_BRACKET)
-                                                             &mkp RCLK        &mkp MCLK           &mkp LCLK            &mkp LCLK          &mkp MCLK           &mkp RCLK
+&control_center       &kp ESC                &kp LC(S)         &kp TAB              &kp LG(SPACE)       &to 0                &to 0              &kp RG(SPACE)       &kp TAB         &kp RC(S)        &kp ESC               &control_center
+&fullscreen           &mmv (MOVE_X(-600))    &mmv MOVE_Y(600)  &mmv (MOVE_Y(-600))  &mmv MOVE_X(600)    &kp LC(LS(LG(A)))    &kp LC(LS(LG(A)))  &mmv MOVE_LEFT      &mmv MOVE_DOWN  &mmv MOVE_UP     &mmv MOVE_RIGHT       &fullscreen
+&kp LG(LEFT_BRACKET)  &kp LG(RIGHT_BRACKET)  &msc SCRL_LEFT    &msc SCRL_RIGHT      &msc (MOVE_Y(-20))  &msc MOVE_Y(20)      &msc MOVE_Y(20)    &msc (MOVE_Y(-20))  &msc SCRL_LEFT  &msc SCRL_RIGHT  &kp RG(LEFT_BRACKET)  &kp RG(RIGHT_BRACKET)
+                                                               &mkp RCLK            &mkp MCLK           &mkp LCLK            &mkp LCLK          &mkp MCLK           &mkp RCLK
             >;
         };
 
