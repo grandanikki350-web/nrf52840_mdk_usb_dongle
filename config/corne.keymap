@@ -104,10 +104,10 @@
 
         layer_7 {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-                        &trans  &trans  &trans    &trans  &trans  &trans
+&kp LC(LS(A))  &kp LC(LS(E))      &kp LC(LS(Y))  &kp LS(LG(A))      &mt (LC(LA(LS(K)))) LC(LS(K))  &to 6                &to 6              &mt (RC(RA(RS(K)))) RC(RS(K))  &kp RS(RG(A))      &kp RC(RS(Y))  &kp RC(RS(E))      &kp RC(RS(A))
+&kp LC(LS(Q))  &kp LC(LS(H))      &kp LC(LS(F))  &kp LC(LS(LG(U)))  &kp LC(LS(LG(P)))              &kp LC(LS(X))        &kp RC(RS(X))      &kp RC(RS(RG(P)))              &kp RC(RS(RG(U)))  &kp RC(RS(F))  &kp RC(RS(H))      &kp RC(RS(Q))
+&kp LC(LS(T))  &kp LC(LS(LG(K)))  &kp LS(LA(H))  &kp LS(LA(C))      &kp LS(LA(O))                  &kp LC(LS(B))        &kp RC(RS(B))      &kp RS(RA(O))                  &kp RS(RA(C))      &kp RS(RA(H))  &kp RC(RS(RG(K)))  &kp RC(RS(T))
+                                                 &to 0              &kp LC(LS(LG(N)))              &kp LC(LS(LG(G)))    &kp RC(RS(RG(G)))  &kp RC(RS(RG(N)))              &to 0
             >;
         };
     };
