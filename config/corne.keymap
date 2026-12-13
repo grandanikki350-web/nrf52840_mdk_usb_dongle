@@ -140,10 +140,10 @@
 
         layer_11 {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-                        &trans  &trans  &trans    &trans  &trans  &trans
+&trans  &trans        &kp DOWN          &kp UP_ARROW        &trans         &trans    &trans  &trans          &kp UP_ARROW   &kp DOWN          &trans        &trans
+&trans  &kp LA(DOWN)  &kp LA(UP_ARROW)  &kp LA(LEFT_ARROW)  &kp LA(RIGHT)  &trans    &trans  &kp RA(LEFT)    &kp RA(RIGHT)  &kp RA(UP_ARROW)  &kp RA(DOWN)  &trans
+&trans  &kp LG(DOWN)  &kp LG(UP_ARROW)  &kp LG(LEFT_ARROW)  &kp LG(RIGHT)  &trans    &trans  &kp RG(LEFT)    &kp RG(RIGHT)  &kp RG(UP_ARROW)  &kp RG(DOWN)  &trans
+                                        &kp LEFT_ARROW      &kp RIGHT      &to 0     &to 0   &kp LEFT_ARROW  &kp RIGHT
             >;
         };
     };
