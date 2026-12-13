@@ -36,6 +36,52 @@
         };
     };
 
+    combos {
+        compatible = "zmk,combos";
+
+        rshift12 {
+            bindings = <&sk RSHFT>;
+            key-positions = <8 9>;
+            layers = <12>;
+            slow-release;
+        };
+
+        lshift12 {
+            bindings = <&sk LSHFT>;
+            key-positions = <3 2>;
+            layers = <12>;
+            slow-release;
+        };
+
+        lguidefaultlayer {
+            bindings = <&kt LGUI>;
+            key-positions = <28 16>;
+            layers = <0>;
+            slow-release;
+        };
+
+        rguidefaultlayer {
+            bindings = <&kt RGUI>;
+            key-positions = <19 31>;
+            layers = <0>;
+            slow-release;
+        };
+
+        lshift {
+            bindings = <&kt LSHFT>;
+            key-positions = <2 3>;
+            layers = <0>;
+            slow-release;
+        };
+
+        rshift {
+            bindings = <&kt RSHFT>;
+            key-positions = <8 9>;
+            layers = <0>;
+            slow-release;
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
