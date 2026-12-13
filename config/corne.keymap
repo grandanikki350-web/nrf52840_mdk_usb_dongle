@@ -131,10 +131,10 @@
 
         layer_10 {
             bindings = <
-&trans  &kp LC(LS(LG(DOWN)))  &kp LC(LS(LG(UP_ARROW)))  &kp LC(LS(LG(LEFT_ARROW)))  &kp LC(LS(LG(RIGHT)))  &trans    &trans  &kp RC(RS(RG(LEFT)))  &kp RC(RS(RG(RIGHT_ARROW)))  &kp RC(RS(RG(UP_ARROW)))  &kp RC(RS(RG(DOWN_ARROW)))  &trans
-&trans  &kp LC(LG(DOWN))      &kp LC(LG(UP_ARROW))      &kp LC(LG(LEFT))            &kp LC(LG(RIGHT))      &trans    &trans  &kp RC(RG(LEFT))      &kp RC(RG(RIGHT))            &kp RC(RG(UP_ARROW))      &kp RC(RG(DOWN))            &trans
-&trans  &fullscreen           &kp LC(R)                 &kp LC(T)                   &kp LC(F)              &trans    &trans  &kp RC(F)             &kp RC(T)                    &kp RC(R)                 &fullscreen                 &trans
-                                                        &to 0                       &to 2                  &trans    &trans  &to 2                 &to 0
+&none  &kp LC(LS(LG(DOWN)))  &kp LC(LS(LG(UP_ARROW)))  &kp LC(LS(LG(LEFT_ARROW)))  &kp LC(LS(LG(RIGHT)))  &none    &none  &kp RC(RS(RG(LEFT)))  &kp RC(RS(RG(RIGHT_ARROW)))  &kp RC(RS(RG(UP_ARROW)))  &kp RC(RS(RG(DOWN_ARROW)))  &none
+&none  &kp LC(LG(DOWN))      &kp LC(LG(UP_ARROW))      &kp LC(LG(LEFT))            &kp LC(LG(RIGHT))      &none    &none  &kp RC(RG(LEFT))      &kp RC(RG(RIGHT))            &kp RC(RG(UP_ARROW))      &kp RC(RG(DOWN))            &none
+&none  &fullscreen           &kp LC(R)                 &kp LC(T)                   &kp LC(F)              &none    &none  &kp RC(F)             &kp RC(T)                    &kp RC(R)                 &fullscreen                 &none
+                                                       &to 0                       &to 2                  &none    &none  &to 2                 &to 0
             >;
         };
 
@@ -144,6 +144,15 @@
 &none  &kp LA(DOWN)  &kp LA(UP_ARROW)  &kp LA(LEFT_ARROW)  &kp LA(RIGHT)  &none    &none  &kp RA(LEFT)    &kp RA(RIGHT)  &kp RA(UP_ARROW)  &kp RA(DOWN)  &none
 &none  &kp LG(DOWN)  &kp LG(UP_ARROW)  &kp LG(LEFT_ARROW)  &kp LG(RIGHT)  &none    &none  &kp RG(LEFT)    &kp RG(RIGHT)  &kp RG(UP_ARROW)  &kp RG(DOWN)  &none
                                        &kp LEFT_ARROW      &kp RIGHT      &to 0    &to 0  &kp LEFT_ARROW  &kp RIGHT
+            >;
+        };
+
+        layer_12 {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+                        &trans  &trans  &trans    &trans  &trans  &trans
             >;
         };
     };
