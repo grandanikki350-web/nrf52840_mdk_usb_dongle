@@ -1,55 +1,37 @@
-{
-  "id": "corne_dongle",
-  "name": "Corne (42-Key Dongle)",
-  "layouts": {
-    "foostan_corne_6col_layout": {
-      "layout": [
-        {"row": 0, "col": 0, "x": 0, "y": 0.375},
-        {"row": 0, "col": 1, "x": 1, "y": 0.375},
-        {"row": 0, "col": 2, "x": 2, "y": 0.125},
-        {"row": 0, "col": 3, "x": 3, "y": 0},
-        {"row": 0, "col": 4, "x": 4, "y": 0.125},
-        {"row": 0, "col": 5, "x": 5, "y": 0.25},
-        {"row": 0, "col": 6, "x": 9, "y": 0.25},
-        {"row": 0, "col": 7, "x": 10, "y": 0.125},
-        {"row": 0, "col": 8, "x": 11, "y": 0},
-        {"row": 0, "col": 9, "x": 12, "y": 0.125},
-        {"row": 0, "col": 10, "x": 13, "y": 0.375},
-        {"row": 0, "col": 11, "x": 14, "y": 0.375},
+#include <behaviors.dtsi>
+#include <dt-bindings/zmk/keys.h>
+#include <dt-bindings/zmk/bt.h>
+#include <dt-bindings/zmk/outputs.h>
 
-        {"row": 1, "col": 0, "x": 0, "y": 1.375},
-        {"row": 1, "col": 1, "x": 1, "y": 1.375},
-        {"row": 1, "col": 2, "x": 2, "y": 1.125},
-        {"row": 1, "col": 3, "x": 3, "y": 1},
-        {"row": 1, "col": 4, "x": 4, "y": 1.125},
-        {"row": 1, "col": 5, "x": 5, "y": 1.25},
-        {"row": 1, "col": 6, "x": 9, "y": 1.25},
-        {"row": 1, "col": 7, "x": 10, "y": 1.125},
-        {"row": 1, "col": 8, "x": 11, "y": 1},
-        {"row": 1, "col": 9, "x": 12, "y": 1.125},
-        {"row": 1, "col": 10, "x": 13, "y": 1.375},
-        {"row": 1, "col": 11, "x": 14, "y": 1.375},
+/ {
+    keymap {
+        compatible = "zmk,keymap";
 
-        {"row": 2, "col": 0, "x": 0, "y": 2.375},
-        {"row": 2, "col": 1, "x": 1, "y": 2.375},
-        {"row": 2, "col": 2, "x": 2, "y": 2.125},
-        {"row": 2, "col": 3, "x": 3, "y": 2},
-        {"row": 2, "col": 4, "x": 4, "y": 2.125},
-        {"row": 2, "col": 5, "x": 5, "y": 2.25},
-        {"row": 2, "col": 6, "x": 9, "y": 2.25},
-        {"row": 2, "col": 7, "x": 10, "y": 2.125},
-        {"row": 2, "col": 8, "x": 11, "y": 2},
-        {"row": 2, "col": 9, "x": 12, "y": 2.125},
-        {"row": 2, "col": 10, "x": 13, "y": 2.375},
-        {"row": 2, "col": 11, "x": 14, "y": 2.375},
+        default_layer {
+            bindings = <
+&kp TAB    &kp Q  &kp W  &kp E     &kp R  &kp T        &kp Y      &kp U  &kp I      &kp O    &kp P     &kp BSPC
+&kp LCTRL  &kp A  &kp S  &kp D     &kp F  &kp G        &kp H      &kp J  &kp K      &kp L    &kp SEMI  &kp SQT
+&kp LSHFT  &kp Z  &kp X  &kp C     &kp V  &kp B        &kp N      &kp M  &kp COMMA  &kp DOT  &kp FSLH  &kp ESC
+                         &kp LGUI  &mo 1  &kp SPACE    &kp ENTER  &mo 2  &kp RALT
+            >;
+        };
 
-        {"row": 3, "col": 3, "x": 3.5, "y": 3.25},
-        {"row": 3, "col": 4, "x": 4.55, "y": 3.4, "r": 15, "rx": 4.55, "ry": 3.4},
-        {"row": 3, "col": 5, "x": 5.75, "y": 3.65, "h": 1.5, "r": 30, "rx": 5.75, "ry": 3.65},
-        {"row": 3, "col": 6, "x": 8.25, "y": 3.65, "h": 1.5, "r": -30, "rx": 8.25, "ry": 3.65},
-        {"row": 3, "col": 7, "x": 9.45, "y": 3.4, "r": -15, "rx": 9.45, "ry": 3.4},
-        {"row": 3, "col": 8, "x": 10.5, "y": 3.25}
-      ]
-    }
-  }
-}
+        lower_layer {
+            bindings = <
+&kp TAB    &kp N1  &kp N2  &kp N3    &kp N4  &kp N5       &kp N6    &kp N7    &kp N8  &kp N9     &kp N0  &kp BSPC
+&bt BT_CLR &trans  &trans  &trans    &trans  &out OUT_USB &kp LEFT  &kp DOWN  &kp UP  &kp RIGHT  &trans  &trans
+&kp LSHFT  &trans  &trans  &trans    &trans  &trans       &trans    &trans    &trans  &trans     &trans  &trans
+                           &kp LGUI  &trans  &kp SPACE    &kp ENTER &trans    &kp RALT
+            >;
+        };
+
+        raise_layer {
+            bindings = <
+&kp TAB    &kp EXCL  &kp AT  &kp HASH  &kp DLLR  &kp PRCNT    &kp CARET  &kp AMPS   &kp ASTRK  &kp LPAR  &kp RPAR  &kp BSPC
+&kp LCTRL  &trans    &trans  &trans    &trans    &trans       &kp MINUS  &kp EQUAL  &kp LBKT   &kp RBKT  &kp BSLH  &kp GRAVE
+&kp LSHFT  &trans    &trans  &trans    &trans    &trans       &kp UNDER  &kp PLUS   &kp LBRC   &kp RBRC  &kp PIPE  &kp TILDE
+                             &kp LGUI  &trans    &kp SPACE    &kp ENTER  &trans     &kp RALT
+            >;
+        };
+    };
+};
