@@ -247,7 +247,7 @@
         layer_10 {
             bindings = <
 &none           &kp LC(LS(LG(DOWN)))  &kp LC(LS(LG(UP_ARROW)))  &kp LC(LS(LG(LEFT_ARROW)))  &kp LC(LS(LG(RIGHT)))  &kp LC(LG(NUMBER_6))    &kp RC(RG(NUMBER_6))  &kp RC(RS(RG(LEFT)))  &kp RC(RS(RG(RIGHT_ARROW)))  &kp RC(RS(RG(UP_ARROW)))  &kp RC(RS(RG(DOWN_ARROW)))  &none
-&none           &kp LC(LG(DOWN))      &kp LC(LG(UP_ARROW))      &kp LC(LG(LEFT))            &kp LC(LG(RIGHT))      &kp LC(LG(NUMBER_3))    &kp RC(RG(NUMBER_3))  &kp RC(RG(LEFT))      &kp RC(RG(RIGHT))            &kp RC(RG(UP_ARROW))      &kp RC(RG(DOWN))            &none
+&kp LC(LA(H))   &kp LC(LG(DOWN))      &kp LC(LG(UP_ARROW))      &kp LC(LG(LEFT))            &kp LC(LG(RIGHT))      &kp LC(LG(NUMBER_3))    &kp RC(RG(NUMBER_3))  &kp RC(RG(LEFT))      &kp RC(RG(RIGHT))            &kp RC(RG(UP_ARROW))      &kp RC(RG(DOWN))            &kp RC(RA(H))
 &kp LC(LG(N5))  &fullscreen           &kp LC(R)                 &kp LC(T)                   &kp LC(F)              &kp LC(LG(N7))          &kp RC(RG(N7))        &kp RC(F)             &kp RC(T)                    &kp RC(R)                 &fullscreen                 &kp RC(RG(N5))
                                                                 &to 0                       &to 2                  &kp LC(LG(N8))          &kp RC(RG(N8))        &to 2                 &to 0
             >;
