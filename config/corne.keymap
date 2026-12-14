@@ -198,7 +198,7 @@
         layer_3 {
             bindings = <
 &to 0              &mt (LA(LS(LG(W)))) LG(X)  &kp LC(LS(W))              &kp LS(LG(Z))          &kp LG(Z)                  &msc MOVE_Y(15)       &msc MOVE_Y(15)     &kp RG(Z)                  &kp RS(RG(Z))          &kp RC(RS(W))              &mt (RA(RS(RG(W)))) RG(X)  &to 0
-&kp LA(LS(LG(S)))  &kp LG(LEFT_BRACE)         &kp LA(LG(PIPE))           &kp LG(PIPE)           &kp RG(RIGHT_BRACE)        &msc (MOVE_Y(-15))    &msc (MOVE_Y(-15))  &kp RG(LEFT_PARENTHESIS)   &kp RG(PIPE)           &kp RA(RG(PIPE))           &kp RG(RIGHT_PARENTHESIS)  &kp RA(RS(RG(S)))
+&kp LA(LS(LG(S)))  &kp LG(LEFT_BRACE)         &kp LA(LG(PIPE))           &kp LG(PIPE)           &kp RG(RIGHT_BRACE)        &msc (MOVE_Y(-15))    &msc (MOVE_Y(-15))  &kp RG(LEFT_BRACE)         &kp RG(PIPE)           &kp RA(RG(PIPE))           &kp RG(RIGHT_BRACE)        &kp RA(RS(RG(S)))
 &fullscreen        &mt (LA(LS(LG(V)))) LG(V)  &mt (LS(LG(W))) LS(LG(T))  &kp LG(DOUBLE_QUOTES)  &kp LG(EQUAL)              &kp LG(SQT)           &kp RG(SQT)         &kp RG(EQUAL)              &kp RG(DOUBLE_QUOTES)  &mt (RS(RG(W))) RS(RG(T))  &mt (RA(RS(RG(V)))) RG(V)  &fullscreen
                                                                          &kp LA(LG(E))          &mt (LS(LG(N))) LA(LG(N))  &mt (LALT) LG(N)      &mt (RALT) RG(N)    &mt (RS(RG(N))) RA(RG(N))  &kp RA(RG(E))
             >;
