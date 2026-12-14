@@ -4,11 +4,11 @@ include:
     cmake-args: -DCONFIG_BUILD_OUTPUT_UF2=y
     artifact-name: corne_dongle
 
-  - board: nice_nano_v2
+  - board: nice_nano//nrf52840
     shield: corne_right
     artifact-name: corne_right
 
-  - board: nice_nano_v2
+  - board: nice_nano//nrf52840
     shield: corne_left
     artifact-name: corne_left
 
@@ -17,6 +17,6 @@ include:
     cmake-args: -DCONFIG_BUILD_OUTPUT_UF2=y
     artifact-name: settings_reset_dongle
 
-  - board: nice_nano_v2
+  - board: nice_nano//nrf52840
     shield: settings_reset
     artifact-name: settings_reset_nice_nano
