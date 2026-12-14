@@ -149,6 +149,20 @@
             layers = <0>;
             slow-release;
         };
+
+        layerone {
+            bindings = <&to 1>;
+            key-positions = <14 13>;
+            layers = <0>;
+            slow-release;
+        };
+
+        layeroneright {
+            bindings = <&to 1>;
+            key-positions = <21 22>;
+            layers = <0>;
+            slow-release;
+        };
     };
 
     keymap {
