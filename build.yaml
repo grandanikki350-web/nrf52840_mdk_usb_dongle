@@ -1,47 +1,25 @@
+---
 include:
-  # --- SET 1: DONGLE SETUP (Dongle = Central, Both Halves = Peripherals) ---
+  # 1. Dongle setup (Dongle = Central, Left & Right = Peripherals)
   - board: nrf52840_mdk_usb_dongle
     shield: corne_dongle
-    cmake-args: -DCONFIG_BUILD_OUTPUT_UF2=y
     artifact-name: corne_dongle_central
-
   - board: nice_nano/nrf52840/zmk
     shield: corne_left
-    cmake-args: -DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
-    artifact-name: corne_left_for_dongle
-
+    artifact-name: corne_left_peripheral
   - board: nice_nano/nrf52840/zmk
     shield: corne_right
-    cmake-args: -DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
-    artifact-name: corne_right_for_dongle
+    artifact-name: corne_right_peripheral
 
-  # --- SET 2: LEFT CENTRAL SETUP (No Dongle: Left = Central, Right = Peripheral) ---
-  - board: nice_nano/nrf52840/zmk
-    shield: corne_left
-    cmake-args: -DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=y
-    artifact-name: corne_left_central
-
-  - board: nice_nano/nrf52840/zmk
-    shield: corne_right
-    cmake-args: -DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
-    artifact-name: corne_right_for_left_central
-
-  # --- SET 3: RIGHT CENTRAL SETUP (No Dongle: Right = Central, Left = Peripheral) ---
+  # 2. Standalone Right-Central setup (Right = Central, pairs with corne_left_peripheral)
   - board: nice_nano/nrf52840/zmk
     shield: corne_right_central
     artifact-name: corne_right_central
 
-  - board: nice_nano/nrf52840/zmk
-    shield: corne_left_sub
-    artifact-name: corne_left_for_right_central
-
-  # --- SETTINGS RESET (Flash before switching between sets) ---
-  - board: nrf52840_mdk_usb_dongle
-    shield: settings_reset
-    cmake-args: -DCONFIG_BUILD_OUTPUT_UF2=y
-    artifact-name: settings_reset_dongle
-
+  # 3. Settings Reset firmware for both boards
   - board: nice_nano/nrf52840/zmk
     shield: settings_reset
     artifact-name: settings_reset_nice_nano
-
+  - board: nrf52840_mdk_usb_dongle
+    shield: settings_reset
+    artifact-name: settings_reset_dongle
