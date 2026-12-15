@@ -1,25 +1,38 @@
+---
 include:
+  # 1. Dongle Central
+  - board: nrf52840_mdk_usb_dongle
+    shield: corne_dongle
+    cmake-args: -DCONFIG_BUILD_OUTPUT_UF2=y
+    artifact-name: corne_dongle
 
+  # 2. Left Central (Built-in default)
   - board: nice_nano_v2
     shield: corne_left
-    cmake-args: "-DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=y"
     artifact-name: corne_left_central
 
-  - board: nice_nano_v2
-    shield: corne_right
-    cmake-args: "-DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=y -DCONFIG_ZMK_BLE=y"
-    artifact-name: corne_right_central
-
+  # 3. Left Peripheral (For Dongle or Right-Central)
   - board: nice_nano_v2
     shield: corne_left
-    cmake-args: "-DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n"
+    cmake-args: -DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
     artifact-name: corne_left_peripheral
 
+  # 4. Right Central (Custom shield)
+  - board: nice_nano_v2
+    shield: corne_right_central
+    artifact-name: corne_right_central
+
+  # 5. Right Peripheral (Built-in default)
   - board: nice_nano_v2
     shield: corne_right
-    cmake-args: "-DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n"
+    cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
     artifact-name: corne_right_peripheral
 
+  # 6. Settings Reset for both boards
   - board: nice_nano_v2
     shield: settings_reset
     artifact-name: settings_reset_nice_nano
+  - board: nrf52840_mdk_usb_dongle
+    shield: settings_reset
+    cmake-args: -DCONFIG_BUILD_OUTPUT_UF2=y
+    artifact-name: settings_reset_dongle
