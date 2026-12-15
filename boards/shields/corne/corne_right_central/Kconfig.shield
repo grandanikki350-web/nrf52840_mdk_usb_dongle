@@ -1,2 +1,0 @@
-config SHIELD_CORNE_RIGHT_CENTRAL
-    def_bool $(shields_list_contains,corne_right_central)
