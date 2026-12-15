@@ -25,6 +25,7 @@ include:
   # 5. Right Peripheral (Built-in default)
   - board: nice_nano/nrf52840/zmk
     shield: corne_right
+    cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
     artifact-name: corne_right_peripheral
 
   # 6. Settings Reset for both boards
