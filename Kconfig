@@ -1,0 +1,2 @@
+rsource "boards/shields/*/Kconfig.shield"
+rsource "boards/shields/*/Kconfig.defconfig"
