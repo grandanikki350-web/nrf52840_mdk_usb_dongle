@@ -6,10 +6,12 @@ include:
 
   - board: nice_nano//nrf52840
     shield: corne_right
+    cmake-args: -DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
     artifact-name: corne_right
 
   - board: nice_nano//nrf52840
     shield: corne_left
+    cmake-args: -DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
     artifact-name: corne_left
 
   - board: nrf52840_mdk_usb_dongle
@@ -20,3 +22,4 @@ include:
   - board: nice_nano//nrf52840
     shield: settings_reset
     artifact-name: settings_reset_nice_nano
+
