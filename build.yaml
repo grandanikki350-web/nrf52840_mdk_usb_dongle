@@ -1,22 +1,32 @@
 ---
 include:
-  # 1. Dongle setup (Dongle = Central, Left & Right = Peripherals)
+  # 1. Dongle Central
   - board: nrf52840_mdk_usb_dongle
     shield: corne_dongle
     artifact-name: corne_dongle_central
+
+  # 2. Left Central (Built-in default)
   - board: nice_nano/nrf52840/zmk
     shield: corne_left
-    artifact-name: corne_left_peripheral
-  - board: nice_nano/nrf52840/zmk
-    shield: corne_right
-    artifact-name: corne_right_peripheral
+    artifact-name: corne_left_central
 
-  # 2. Standalone Right-Central setup (Right = Central, pairs with corne_left_peripheral)
+  # 3. Left Peripheral (For Dongle or Right-Central)
+  - board: nice_nano/nrf52840/zmk
+    shield: corne_left
+    cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+    artifact-name: corne_left_peripheral
+
+  # 4. Right Central (Custom shield)
   - board: nice_nano/nrf52840/zmk
     shield: corne_right_central
     artifact-name: corne_right_central
 
-  # 3. Settings Reset firmware for both boards
+  # 5. Right Peripheral (Built-in default)
+  - board: nice_nano/nrf52840/zmk
+    shield: corne_right
+    artifact-name: corne_right_peripheral
+
+  # 6. Settings Reset for both boards
   - board: nice_nano/nrf52840/zmk
     shield: settings_reset
     artifact-name: settings_reset_nice_nano
