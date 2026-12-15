@@ -1,0 +1,2 @@
+config SHIELD_CORNE_DONGLE_RIGHT
+    def_bool $(shields_list_contains,corne_dongle_right)
