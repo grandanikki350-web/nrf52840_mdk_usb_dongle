@@ -4,12 +4,12 @@ include:
     cmake-args: -DCONFIG_BUILD_OUTPUT_UF2=y
     artifact-name: corne_dongle
 
-  - board: nice_nano//nrf52840
+  - board: nice_nano/nrf52840/zmk
     shield: corne_right
     cmake-args: -DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
     artifact-name: corne_right
 
-  - board: nice_nano//nrf52840
+  - board: nice_nano/nrf52840/zmk
     shield: corne_left
     cmake-args: -DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
     artifact-name: corne_left
@@ -19,7 +19,7 @@ include:
     cmake-args: -DCONFIG_BUILD_OUTPUT_UF2=y
     artifact-name: settings_reset_dongle
 
-  - board: nice_nano//nrf52840
+  - board: nice_nano/nrf52840/zmk
     shield: settings_reset
     artifact-name: settings_reset_nice_nano
 
