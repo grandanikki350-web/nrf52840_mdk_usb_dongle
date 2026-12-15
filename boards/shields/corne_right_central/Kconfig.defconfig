@@ -1,12 +1,10 @@
 if SHIELD_CORNE_RIGHT_CENTRAL
 
 config ZMK_KEYBOARD_NAME
-    default "Corne Right"
-
-config ZMK_SPLIT
-    default y
+    default "Corne"
 
 config ZMK_SPLIT_ROLE_CENTRAL
     default y
 
 endif
+
