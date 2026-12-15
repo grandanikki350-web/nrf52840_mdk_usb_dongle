@@ -1,5 +1,11 @@
 #include <boards/shields/corne/corne.dtsi>
 
+/ {
+    chosen {
+        /delete-property/ zephyr,display;
+    };
+};
+
 &default_transform {
     col-offset = <6>;
 };
