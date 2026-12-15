@@ -1,0 +1,12 @@
+if SHIELD_CORNE_RIGHT_SOLO
+
+config ZMK_KEYBOARD_NAME
+    default "Corne Right"
+
+config BT_MAX_CONN
+    default 5
+
+config BT_MAX_PAIRED
+    default 5
+
+endif
