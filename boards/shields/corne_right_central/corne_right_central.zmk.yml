@@ -1,0 +1,8 @@
+file_format: "1"
+id: corne_right_central
+name: Corne Right Central
+type: shield
+url: https://github.com
+requires: [pro_micro]
+features:
+  - keys
