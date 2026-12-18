@@ -25,11 +25,12 @@ include:
     cmake-args: -DCONFIG_ZMK_SPLIT=y -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
     artifact-name: corne_left_peripheral
 
-    # 4. Right Central (Custom shield)
-  - board: nice_nano_v2
-    shield: corne_right_central
+   # 4. Right Central (Custom shield)
+  - board: nice_nano_v2 # Use nice_nano/nrf52840/zmk if on ZMK main/Zephyr 4.1    
+    shield: corne_right-central
     snippet: studio-rpc-usb-uart
     artifact-name: corne_right_central
+
 
   # 5. Right Peripheral (Built-in default)
   - board: nice_nano_v2
