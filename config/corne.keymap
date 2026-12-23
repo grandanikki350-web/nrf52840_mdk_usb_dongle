@@ -244,7 +244,7 @@
             bindings = <
 &mt (LC(Q)) LC(L)  &kp C_REWIND           &kp C_FAST_FORWARD  &kp LC(LS(M))         &kp LA(LS(E))         &kp LC(LA(LS(M)))    &kp RC(RA(RS(M)))  &kp RA(RS(E))         &kp RC(RS(M))         &kp C_FAST_FORWARD  &kp C_REWIND           &mt (RC(Q)) RC(L)
 &kp LC(J)          &kp LC(LS(LG(A)))      &kp C_AL_LOCK       &kp C_VOLUME_UP       &kp C_VOLUME_DOWN     &kp C_MUTE           &kp C_MUTE         &kp C_VOLUME_DOWN     &kp C_VOLUME_UP       &kp C_AL_LOCK       &kp RC(RS(RG(A)))      &kp RC(J)
-&kp LC(LG(U))      &mt (LC(LS(M))) LC(N)  &kp LG(R)           &kp C_BRIGHTNESS_INC  &kp C_BRIGHTNESS_DEC  &kp C_PLAY_PAUSE     &kp C_PLAY_PAUSE   &kp C_BRIGHTNESS_DEC  &kp C_BRIGHTNESS_INC  &kp RG(R)           &mt (RC(RS(F))) RC(N)  &kp RC(RG(U))
+&kp LC(LG(U))      &mt (LC(LS(N))) LC(N)  &kp LG(R)           &kp C_BRIGHTNESS_INC  &kp C_BRIGHTNESS_DEC  &kp C_PLAY_PAUSE     &kp C_PLAY_PAUSE   &kp C_BRIGHTNESS_DEC  &kp C_BRIGHTNESS_INC  &kp RG(R)           &mt (RC(RS(N))) RC(N)  &kp RC(RG(U))
                                                               &to 0                 &to 7                 &to 3                &to 3              &to 7                 &to 0
             >;
         };
